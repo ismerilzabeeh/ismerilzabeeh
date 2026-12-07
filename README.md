@@ -10,6 +10,6 @@ Welcome to my official GitHub profile! I am **Ismail Zabeeh**, widely known by m
 - 🎶 **Focus:** Live Music, Guitar Solos, Music Production & Tech
 
 ### 🌐 Connect With Me
-- 📸 **Instagram:** [@iismerilzabeeh](https://instagram.com)
+- 📸 **Instagram:** [@ismerilzabeeh](https://instagram.com)
 - 🎵 **TikTok:** [@ismerilzabeeh](https://tiktok.com)
 - 💻 **GitHub:** [@ismerilzabeeh](https://github.com)
