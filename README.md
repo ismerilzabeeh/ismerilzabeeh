@@ -11,5 +11,5 @@ Welcome to my official GitHub profile! I am **Ismail Zabeeh**, widely known by m
 
 ### 🌐 Connect With Me
 - 📸 **Instagram:** [@ismerilzabeeh](https://instagram.com)
-- 🎵 **TikTok:** [@ismerilzabeeh](https://tiktok.com)
+- 🎵 **TikTok:** [@iismerilzabeeh](https://tiktok.com)
 - 💻 **GitHub:** [@ismerilzabeeh](https://github.com)
